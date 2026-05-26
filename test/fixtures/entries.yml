@@ -1,0 +1,21 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  created_for: 2026-05-26
+  lunch: MyString
+  dinner: MyString
+  supplements: MyString
+  sleep: 9.99
+  bp_med_at: 2026-05-26 11:10:05
+  bp_readings: MyString
+  notes: MyText
+
+two:
+  created_for: 2026-05-26
+  lunch: MyString
+  dinner: MyString
+  supplements: MyString
+  sleep: 9.99
+  bp_med_at: 2026-05-26 11:10:05
+  bp_readings: MyString
+  notes: MyText
