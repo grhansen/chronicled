@@ -1,2 +1,5 @@
+[env]
+_.path = ["{{ config_root }}/bin"]
+
 [tools]
 ruby = "4.0.3"

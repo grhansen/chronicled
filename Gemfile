@@ -6,6 +6,8 @@ source "https://rubygems.org"
 gem "bootsnap", "~> 1.24", require: false
 # Bundle and process CSS [https://github.com/rails/cssbundling-rails]
 gem "cssbundling-rails", "~> 1.4"
+# Support for Tailwind
+gem "foreman", "~> 0.90.0"
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
 gem "image_processing", "~> 1.14"
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
@@ -30,6 +32,7 @@ gem "solid_queue", "~> 1.4"
 gem "solid_cable", "~> 3.0"
 # Hotwire's modest JavaScript framework [https://stimulus.hotwired.dev]
 gem "stimulus-rails", "~> 1.3"
+gem "tailwindcss-rails", "~> 4.4"
 # Add HTTP asset caching/compression and X-Sendfile acceleration to Puma [https://github.com/basecamp/thruster/]
 gem "thruster", "~> 0.1", require: false
 # Hotwire's SPA-like page accelerator [https://turbo.hotwired.dev]
