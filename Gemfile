@@ -11,7 +11,7 @@ gem "foreman", "~> 0.90.0"
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
 gem "image_processing", "~> 1.14"
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
-gem "jbuilder", "~> 2.14"
+gem "jbuilder", "~> 2.15"
 # Use JavaScript with ESM import maps [https://github.com/rails/importmap-rails]
 gem "importmap-rails", "~> 2.2"
 # Deploy this application anywhere as a Docker container [https://kamal-deploy.org]
