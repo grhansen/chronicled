@@ -5,23 +5,40 @@
     <p class="py-2 px-3 bg-green-50 mb-5 text-green-500 font-medium rounded-md inline-block" id="notice"><%= notice %></p>
   <% end %>
 
-  <div class="flex justify-between items-center">
-    <h1 class="font-bold text-4xl">Entries</h1>
-    <%= link_to "New entry", new_entry_path, class: "rounded-md px-3.5 py-2.5 bg-blue-600 hover:bg-blue-500 text-white block font-medium" %>
+  <div class="flex">
+    <div id="panel-main" class="flex w-3/4 justify-between items-center">
+      <h1 class="font-bold text-4xl">Entries</h1>
+      <%= link_to "New Entry", new_entry_path, data: { turbo_frame: "data-frame" }, class: "rounded-md px-3.5 py-2.5 bg-blue-600 hover:bg-blue-500 text-white block font-medium" %>
+    </div>
+    <div id="panel-right" class="w-1/4">
+      <%= turbo_frame_tag "data-frame" do %>
+        <%= render "entries/side_panel" %>
+      <% end %>
+    </div>
   </div>
 
   <div id="entries" class="min-w-full divide-y divide-gray-200 space-y-5">
     <% if @entries.any? %>
-      <% @entries.each do |entry| %>
-        <div class="flex flex-col sm:flex-row justify-between items-center pb-5 sm:pb-0">
-          <%= render entry %>
-          <div class="w-full sm:w-auto flex flex-col sm:flex-row space-x-2 space-y-2">
-            <%= link_to "Show", entry, class: "w-full sm:w-auto text-center rounded-md px-3.5 py-2.5 bg-gray-100 hover:bg-gray-50 inline-block font-medium" %>
-            <%= link_to "Edit", edit_entry_path(entry), class: "w-full sm:w-auto text-center rounded-md px-3.5 py-2.5 bg-gray-100 hover:bg-gray-50 inline-block font-medium" %>
-            <%= button_to "Destroy", entry, method: :delete, class: "w-full sm:w-auto rounded-md px-3.5 py-2.5 text-white bg-red-600 hover:bg-red-500 font-medium cursor-pointer", data: { turbo_confirm: "Are you sure?" } %>
-          </div>
-        </div>
-      <% end %>
+      <table class="table-auto">
+        <thead>
+          <tr>
+            <td>Date</td>
+            <td>Lunch</td>
+            <td>Dinner</td>
+            <td>Supplements</td>
+            <td>Sleep</td>
+            <td>BP Med At</td>
+            <td>BP Readings</td>
+            <td>Notes</td>
+            <td>Actions</td>
+          </tr>
+        </thead>
+        <tbody id="entries_table_body">
+          <% @entries.each do |entry| %>
+            <%= render "entries/entry_item", entry: entry %>
+          <% end %>
+        </tbody>
+      </table>
     <% else %>
       <p class="text-center my-10">No entries found.</p>
     <% end %>

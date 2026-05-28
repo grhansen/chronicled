@@ -1,0 +1,5 @@
+<%= turbo_stream.update "panel-right" do %>
+    <%= render "entries/side_panel" %>
+<% end %>
+
+<%= turbo_stream.replace dom_id(@entry), partial: "entries/entry_item", locals: { entry: @entry } %>

@@ -15,10 +15,6 @@ class EntriesController < ApplicationController
     @entry = Entry.new
   end
 
-  # GET /entries/1/edit
-  def edit
-  end
-
   # POST /entries or /entries.json
   def create
     @entry = Entry.new(entry_params)
@@ -27,11 +23,16 @@ class EntriesController < ApplicationController
       if @entry.save
         format.html { redirect_to @entry, notice: "Entry was successfully created." }
         format.json { render :show, status: :created, location: @entry }
+        format.turbo_stream
       else
         format.html { render :new, status: :unprocessable_entity }
         format.json { render json: @entry.errors, status: :unprocessable_entity }
       end
     end
+  end
+
+  # GET /entries/1/edit
+  def edit
   end
 
   # PATCH/PUT /entries/1 or /entries/1.json
@@ -40,6 +41,7 @@ class EntriesController < ApplicationController
       if @entry.update(entry_params)
         format.html { redirect_to @entry, notice: "Entry was successfully updated.", status: :see_other }
         format.json { render :show, status: :ok, location: @entry }
+        format.turbo_stream
       else
         format.html { render :edit, status: :unprocessable_entity }
         format.json { render json: @entry.errors, status: :unprocessable_entity }
@@ -54,6 +56,7 @@ class EntriesController < ApplicationController
     respond_to do |format|
       format.html { redirect_to entries_path, notice: "Entry was successfully destroyed.", status: :see_other }
       format.json { head :no_content }
+      format.turbo_stream
     end
   end
 
