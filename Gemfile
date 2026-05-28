@@ -9,7 +9,7 @@ gem "cssbundling-rails", "~> 1.4"
 # Support for Tailwind
 gem "foreman", "~> 0.90.0"
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
-gem "image_processing", "~> 1.14"
+gem "image_processing", "~> 2.0"
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
 gem "jbuilder", "~> 2.14"
 # Use JavaScript with ESM import maps [https://github.com/rails/importmap-rails]
