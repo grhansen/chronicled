@@ -22,7 +22,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_05_26_161005) do
     t.string "dinner"
     t.string "lunch"
     t.text "notes"
-    t.decimal "sleep", precision: 2, scale: 2
+    t.decimal "sleep", precision: 4, scale: 2
     t.string "supplements"
     t.datetime "updated_at", null: false
   end
