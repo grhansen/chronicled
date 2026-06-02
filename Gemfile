@@ -27,7 +27,7 @@ gem "rails", "~> 8.1"
 # Use the database-backed adapters for Rails.cache, Active Job, and Action Cable
 gem "solid_cache", "~> 1.0"
 gem "solid_queue", "~> 1.4"
-gem "solid_cable", "~> 3.0"
+gem "solid_cable", "~> 4.0"
 # Hotwire's modest JavaScript framework [https://stimulus.hotwired.dev]
 gem "stimulus-rails", "~> 1.3"
 gem "tailwindcss-rails", "~> 4.4"
