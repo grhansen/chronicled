@@ -15,7 +15,7 @@ gem "jbuilder", "~> 2.14"
 # Use JavaScript with ESM import maps [https://github.com/rails/importmap-rails]
 gem "importmap-rails", "~> 2.2"
 # Deploy this application anywhere as a Docker container [https://kamal-deploy.org]
-gem "kamal", "~> 2.11", require: false
+gem "kamal", "~> 2.12", require: false
 # Use postgresql as the database for Active Record
 gem "pg", "~> 1.6"
 # The modern asset pipeline for Rails [https://github.com/rails/propshaft]
